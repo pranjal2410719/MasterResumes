@@ -1,0 +1,14 @@
+# Private context file — contains personal data, do not share
+pranjal-context.md
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace

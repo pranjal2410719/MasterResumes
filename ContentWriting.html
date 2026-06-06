@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pranjal Yadav Content Writing Resume</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body{
+        background:#f5f5f5;
+        color:#333;
+        line-height:1.6;
+        padding:40px 20px;
+    }
+
+    .print-button{
+        position:fixed;
+        top:20px;
+        right:20px;
+        background:#1d4f91;
+        color:#fff;
+        border:none;
+        border-radius:6px;
+        padding:10px 16px;
+        font-size:0.95rem;
+        font-weight:bold;
+        cursor:pointer;
+        box-shadow:0 4px 12px rgba(0,0,0,0.18);
+        z-index:1000;
+    }
+
+    .print-button:hover{
+        background:#163d70;
+    }
+
+    .resume{
+        max-width:1100px;
+        margin:auto;
+        background:#fff;
+        padding:40px;
+        border-radius:12px;
+        box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    }
+
+    .header{
+        display:flex;
+        justify-content:space-between;
+        align-items:flex-start;
+        flex-wrap:wrap;
+        margin-bottom:30px;
+    }
+
+    .header h1{
+        color:#1d4f91;
+        font-size:2.2rem;
+        margin-bottom:10px;
+    }
+
+    .role{
+        color:#555;
+        font-weight:bold;
+    }
+
+    .contact{
+        text-align:right;
+    }
+
+    .contact a,
+    .contact span{
+        color:#333;
+        text-decoration:none;
+        display:block;
+        margin-bottom:5px;
+    }
+
+    .content{
+        display:grid;
+        grid-template-columns:2fr 1fr;
+        gap:40px;
+    }
+
+    .section{
+        margin-bottom:35px;
+    }
+
+    .section h2{
+        color:#1d4f91;
+        border-bottom:2px solid #1d4f91;
+        padding-bottom:8px;
+        margin-bottom:15px;
+        font-size:1.2rem;
+    }
+
+    .education-item,
+    .project-item{
+        margin-bottom:25px;
+    }
+
+    .education-item h3,
+    .project-item h3{
+        margin-bottom:8px;
+        font-size:1.05rem;
+    }
+
+    .education-meta{
+        color:#666;
+        margin-bottom:10px;
+    }
+
+    ul{
+        padding-left:20px;
+    }
+
+    li{
+        margin-bottom:8px;
+    }
+
+    .skills ul{
+        columns:2;
+    }
+
+    .project-link{
+        color:#1d4f91;
+        text-decoration:none;
+        font-weight:bold;
+    }
+
+    .certifications li{
+        margin-bottom:6px;
+    }
+
+    .coursework{
+        margin-top:10px;
+    }
+
+    @media(max-width:768px){
+        .content{
+            grid-template-columns:1fr;
+        }
+
+        .contact{
+            text-align:left;
+            margin-top:15px;
+        }
+
+        .header{
+            flex-direction:column;
+        }
+    }
+
+    @media print{
+        @page{
+            size:A4;
+            margin:7mm;
+        }
+
+        body{
+            background:#f5f5f5;
+            padding:0;
+            font-size:10.3px;
+            line-height:1.28;
+            -webkit-print-color-adjust:exact;
+            print-color-adjust:exact;
+        }
+
+        .print-button{
+            display:none;
+        }
+
+        .resume{
+            box-shadow:none;
+            border-radius:12px;
+            max-width:none;
+            width:100%;
+            padding:16px;
+        }
+
+        .header{
+            margin-bottom:9px;
+        }
+
+        .header h1{
+            font-size:1.75rem;
+            margin-bottom:4px;
+        }
+
+        .role{
+            font-size:0.9rem;
+        }
+
+        .contact a,
+        .contact span{
+            margin-bottom:2px;
+        }
+
+        .content{
+            grid-template-columns:2fr 1fr;
+            gap:22px;
+        }
+
+        .section{
+            margin-bottom:10px;
+        }
+
+        .section h2{
+            padding-bottom:3px;
+            margin-bottom:6px;
+            font-size:1rem;
+        }
+
+        .education-item,
+        .project-item{
+            margin-bottom:9px;
+        }
+
+        .education-item h3,
+        .project-item h3{
+            margin-bottom:3px;
+            font-size:0.92rem;
+        }
+
+        .education-meta{
+            margin-bottom:3px;
+        }
+
+        ul{
+            padding-left:15px;
+        }
+
+        li{
+            margin-bottom:2px;
+        }
+
+        .certifications li{
+            margin-bottom:2px;
+        }
+
+        .coursework{
+            margin-top:3px;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<button class="print-button" onclick="window.print()">Print / Save PDF</button>
+
+<div class="resume">
+
+    <div class="header">
+        <div>
+            <h1>Pranjal Yadav</h1>
+            <p class="role">B.Tech CSE @ PSIT Kanpur | Content Writer | Blogger & Copywriter</p>
+        </div>
+
+        <div class="contact">
+            <span>Kanpur, India</span>
+            <a href="mailto:2k24.cs1l.2410719@gmail.com">2k24.cs1l.2410719@gmail.com</a>
+            <a href="tel:+919219920362">+91 9219920362</a>
+            <a href="https://medium.com/@devata001god" target="_blank">medium.com/@devata001god</a>
+            <a href="https://linkedin.com/in/-pranjal22/" target="_blank">linkedin.com/in/-pranjal22/</a>
+            <a href="https://github.com/pranjal2410719" target="_blank">github.com/pranjal2410719</a>
+            <a href="https://pranjal2231.netlify.app/" target="_blank">pranjal2231.netlify.app</a>
+        </div>
+    </div>
+
+    <div class="content">
+
+        <!-- LEFT COLUMN -->
+        <div>
+
+            <section class="section">
+                <h2>Professional Summary</h2>
+                <p>
+                    Creative Content Writer and Blogger with published articles on Medium covering technology, 
+                    culture, and product reviews. Experienced in writing SEO-friendly blog posts, editorial 
+                    content, and audience-focused copy with strong English proficiency. Skilled in adapting 
+                    writing style across different formats — from technical deep-dives and roadmaps to 
+                    opinion pieces and product reviews. Knowledgeable in SEO basics including keyword 
+                    research, headings, meta descriptions, and content structuring. Combined with a 
+                    technical background in web development, UI/UX design, and AI prompt engineering 
+                    for versatile, research-backed content creation.
+                </p>
+            </section>
+
+            <section class="section">
+                <h2>Published Work — Medium</h2>
+
+                <div class="project-item">
+                    <h3>Why Are Indian Creators Suddenly Going Vulgar? The Algorithm Nobody Talks About</h3>
+                    <p>
+                        Investigative opinion piece analyzing India's content creator economy and 
+                        algorithm-driven content trends. Researched platform mechanics and audience 
+                        psychology to craft an engaging, emotionally resonant narrative.
+                        <a href="https://medium.com/@devata001god/why-are-indian-creators-suddenly-going-vulgar-the-algorithm-nobody-talks-about-bc0f320bddcf" class="project-link" target="_blank">Read Article</a>
+                    </p>
+                </div>
+
+                <div class="project-item">
+                    <h3>AI Is Not Here to Replace You. It's Here to Expose Whether You've Been Growing.</h3>
+                    <p>
+                Opinion/guidance piece addressing AI anxiety among students and professionals. 
+                        Blended research-backed insights with relatable storytelling to connect with 
+                        a broad audience.
+                        <a href="https://medium.com/@devata001god/ai-is-not-here-to-replace-you-its-here-to-expose-whether-you-ve-been-growing-71f6c578a290" class="project-link" target="_blank">Read Article</a>
+                    </p>
+                </div>
+
+                <div class="project-item">
+                    <h3>Complete Backend Development Roadmap for Beginners in 2026</h3>
+                    <p>
+                        Comprehensive technical guide breaking down backend development concepts for 
+                        beginner audiences. Structured with clear headings, progressive learning paths, 
+                        and actionable advice — optimized for readability and SEO.
+                        <a href="https://medium.com/@devata001god/complete-backend-development-roadmap-for-beginners-in-2026-841c266e4dbc" class="project-link" target="_blank">Read Article</a>
+                    </p>
+                </div>
+
+                <div class="project-item">
+                    <h3>So You Want to Build the Brain of the Internet? A Student's Backend Roadmap</h3>
+                    <p>
+                        Student-focused educational article translating complex backend concepts into 
+                        accessible, motivating content. Used conversational tone and real-world analogies 
+                        to engage readers.
+                        <a href="https://medium.com/@devata001god/so-you-want-to-build-the-brain-of-the-internet-a-students-backend-roadmap-for-2026-bb6ff3c47cee" class="project-link" target="_blank">Read Article</a>
+                    </p>
+                </div>
+
+
+
+            </section>
+
+            <section class="section">
+                <h2>Education</h2>
+
+                <div class="education-item">
+                    <h3>Bachelor of Technology (B.Tech) in Computer Science & Engineering</h3>
+                    <div class="education-meta">
+                        Pranveer Singh Institute Of Technology (PSIT), Kanpur<br>
+                        2028 • Undergraduate • Current CGPA: 7.5
+                    </div>
+                    <p>
+                        Relevant Coursework: Technical Writing, Communication Skills, 
+                        Generative AI, Web Development, UI/UX Design
+                    </p>
+                </div>
+
+                <div class="education-item">
+                    <h3>Intermediate (Class 12) — Science (PCM)</h3>
+                    <div class="education-meta">
+                        Saraswati Vidya Mandir<br>
+                        2024 • Percentage: 84.6%
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>Projects</h2>
+
+                <div class="project-item">
+                    <h3>Veermo — Editorial Portfolio with Visual Storytelling</h3>
+                    <p>
+                        <strong>Technologies:</strong> HTML5, CSS3, JavaScript<br>
+                        <strong>Skills Applied:</strong> Copywriting, Content Strategy, Brand Voice
+                    </p>
+                    <ul>
+                        <li>Created all website copy, project descriptions, and brand narrative for an editorial-style portfolio platform.</li>
+                        <li>Wrote engaging, conversion-focused content aligned with visual design elements and brand voice.</li>
+                        <li>Structured content hierarchy for optimal reader engagement and visual storytelling flow.</li>
+                    </ul>
+                    <p>
+                        <a href="https://veermo.netlify.app/" class="project-link" target="_blank">Live Site</a>
+                    </p>
+                </div>
+
+                <div class="project-item">
+                    <h3>AI Content Generation — Prompt Engineering & Creative Writing</h3>
+                    <p>
+                        <strong>Technologies:</strong> Generative AI, Prompt Engineering, LLMs, Adobe Photoshop
+                    </p>
+                    <ul>
+                        <li>Engineered creative prompts for ChatGPT and DALL·E to produce audience-specific written and visual content.</li>
+                        <li>Iterated on tone, style, and structure of AI-generated copy to match brand voices and editorial guidelines.</li>
+                        <li>Developed reproducible content creation workflows combining AI assistance with human editorial refinement.</li>
+                    </ul>
+                </div>
+
+            </section>
+
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div>
+
+            <section class="section skills">
+                <h2>Skills</h2>
+                <ul>
+                    <li>Content Writing</li>
+                    <li>Blogging</li>
+                    <li>Copywriting</li>
+                    <li>Creative Writing</li>
+                    <li>English Proficiency (Written)</li>
+                    <li>SEO Basics</li>
+                    <li>Editorial Planning</li>
+                    <li>Research & Fact-Checking</li>
+                    <li>Brand Voice Adaptation</li>
+                    <li>Product Descriptions</li>
+                    <li>Prompt Engineering</li>
+                    <li>Canva</li>
+                    <li>Storytelling & Narrative</li>
+                    <li>Deadline Management</li>
+                </ul>
+            </section>
+
+            <section class="section certifications">
+                <h2>Certifications</h2>
+                <ul>
+                    <li><strong>Prompt Engineering for ChatGPT & LLMs</strong> — DeepLearning.AI, June 2024</li>
+                    <li><strong>UI and UX Design Fundamentals</strong> — Design Institute, July 2024</li>
+                    <li><strong>Web Development Hackathon</strong> — Tutedude, July 2025</li>
+                    <li><strong>HackerRank Problem Solving (Basic)</strong> — Cert ID: 9BCB3066DEA3</li>
+                    <li><strong>AI For Everyone</strong> — DeepLearning.AI, May 2024</li>
+                </ul>
+            </section>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

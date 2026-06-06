@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pranjal Yadav System Architecture Resume</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body{
+        background:#f5f5f5;
+        color:#333;
+        line-height:1.6;
+        padding:40px 20px;
+    }
+
+    .print-button{
+        position:fixed;
+        top:20px;
+        right:20px;
+        background:#1d4f91;
+        color:#fff;
+        border:none;
+        border-radius:6px;
+        padding:10px 16px;
+        font-size:0.95rem;
+        font-weight:bold;
+        cursor:pointer;
+        box-shadow:0 4px 12px rgba(0,0,0,0.18);
+        z-index:1000;
+    }
+
+    .print-button:hover{
+        background:#163d70;
+    }
+
+    .resume{
+        max-width:1100px;
+        margin:auto;
+        background:#fff;
+        padding:40px;
+        border-radius:12px;
+        box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    }
+
+    .header{
+        display:flex;
+        justify-content:space-between;
+        align-items:flex-start;
+        flex-wrap:wrap;
+        margin-bottom:30px;
+    }
+
+    .header h1{
+        color:#1d4f91;
+        font-size:2.2rem;
+        margin-bottom:10px;
+    }
+
+    .role{
+        color:#555;
+        font-weight:bold;
+    }
+
+    .contact{
+        text-align:right;
+    }
+
+    .contact a,
+    .contact span{
+        color:#333;
+        text-decoration:none;
+        display:block;
+        margin-bottom:5px;
+    }
+
+    .content{
+        display:grid;
+        grid-template-columns:2fr 1fr;
+        gap:40px;
+    }
+
+    .section{
+        margin-bottom:35px;
+    }
+
+    .section h2{
+        color:#1d4f91;
+        border-bottom:2px solid #1d4f91;
+        padding-bottom:8px;
+        margin-bottom:15px;
+        font-size:1.2rem;
+    }
+
+    .education-item,
+    .project-item{
+        margin-bottom:25px;
+    }
+
+    .education-item h3,
+    .project-item h3{
+        margin-bottom:8px;
+        font-size:1.05rem;
+    }
+
+    .education-meta{
+        color:#666;
+        margin-bottom:10px;
+    }
+
+    ul{
+        padding-left:20px;
+    }
+
+    li{
+        margin-bottom:8px;
+    }
+
+    .skills ul{
+        columns:2;
+    }
+
+    .project-link{
+        color:#1d4f91;
+        text-decoration:none;
+        font-weight:bold;
+    }
+
+    .certifications li{
+        margin-bottom:6px;
+    }
+
+    .coursework{
+        margin-top:10px;
+    }
+
+    @media(max-width:768px){
+        .content{
+            grid-template-columns:1fr;
+        }
+
+        .contact{
+            text-align:left;
+            margin-top:15px;
+        }
+
+        .header{
+            flex-direction:column;
+        }
+    }
+
+    @media print{
+        @page{
+            size:A4;
+            margin:10mm;
+        }
+
+        body{
+            background:#f5f5f5;
+            padding:0;
+            font-size:11px;
+            line-height:1.35;
+            -webkit-print-color-adjust:exact;
+            print-color-adjust:exact;
+        }
+
+        .print-button{
+            display:none;
+        }
+
+        .resume{
+            box-shadow:none;
+            border-radius:12px;
+            max-width:none;
+            width:100%;
+            padding:24px;
+        }
+
+        .header{
+            margin-bottom:14px;
+        }
+
+        .header h1{
+            font-size:2rem;
+            margin-bottom:8px;
+        }
+
+        .contact a{
+            margin-bottom:4px;
+        }
+
+        .content{
+            grid-template-columns:2fr 1fr;
+            gap:30px;
+        }
+
+        .section{
+            margin-bottom:20px;
+        }
+
+        .section h2{
+            padding-bottom:6px;
+            margin-bottom:10px;
+            font-size:1.15rem;
+        }
+
+        .education-item,
+        .project-item{
+            margin-bottom:16px;
+        }
+
+        .education-item h3,
+        .project-item h3{
+            margin-bottom:5px;
+            font-size:1rem;
+        }
+
+        .education-meta{
+            margin-bottom:6px;
+        }
+
+        ul{
+            padding-left:18px;
+        }
+
+        li{
+            margin-bottom:3px;
+        }
+
+        .certifications li{
+            margin-bottom:2px;
+        }
+
+        .coursework{
+            margin-top:5px;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<button class="print-button" onclick="window.print()">Print / Save PDF</button>
+
+<div class="resume">
+
+    <div class="header">
+        <div>
+            <h1>Pranjal Yadav</h1>
+            <p class="role">B.Tech CSE @ PSIT Kanpur | System Design Learner | Software Architecture</p>
+        </div>
+
+        <div class="contact">
+            <span>Kanpur, India</span>
+            <a href="mailto:2k24.cs1l.2410719@gmail.com">2k24.cs1l.2410719@gmail.com</a>
+            <a href="tel:+919219920362">+91 9219920362</a>
+            <a href="https://github.com/pranjal2410719" target="_blank">github.com/pranjal2410719</a>
+            <a href="https://linkedin.com/in/-pranjal22/" target="_blank">linkedin.com/in/-pranjal22/</a>
+            <a href="https://pranjal2231.netlify.app/" target="_blank">pranjal2231.netlify.app</a>
+        </div>
+    </div>
+
+    <div class="content">
+
+        <!-- LEFT COLUMN -->
+        <div>
+
+            <section class="section">
+                <h2>Professional Summary</h2>
+                <p>
+                    Computer Science undergraduate focused on system design fundamentals, web application 
+                    architecture, and production-ready software engineering practices. Hands-on experience 
+                    building modular client-server applications using JavaScript, React, Next.js, Node.js, 
+                    Express.js, REST APIs, MongoDB, and Supabase. Strong understanding of state management, 
+                    API design, database schema design, security architecture, and scalable application 
+                    structure. Passionate about designing maintainable, performant systems with clean 
+                    separation of concerns and robust error handling.
+                </p>
+            </section>
+
+            <section class="section">
+                <h2>Education</h2>
+
+                <div class="education-item">
+                    <h3>Bachelor of Technology (B.Tech) in Computer Science & Engineering</h3>
+                    <div class="education-meta">
+                        Pranveer Singh Institute Of Technology (PSIT), Kanpur<br>
+                        2028 • Undergraduate • Current CGPA: 7.5
+                    </div>
+                    <p>
+                        Relevant Coursework: System Design Basics, Software Architecture, API Design, 
+                        Database Management Systems (DBMS), Data Structures, OOP, Web Development, 
+                        Authentication & Security
+                    </p>
+                </div>
+
+                <div class="education-item">
+                    <h3>Intermediate (Class 12) — Science (PCM)</h3>
+                    <div class="education-meta">
+                        Saraswati Vidya Mandir<br>
+                        2024 • Percentage: 84.6%
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>Projects</h2>
+
+                <div class="project-item">
+                    <h3>Nexus — Architecture-Focused WebGL Editor</h3>
+                    <p>
+                        <strong>Technologies:</strong> JavaScript, Three.js, GSAP, WebGL, State Architecture
+                    </p>
+                    <ul>
+                        <li>Designed a visual editor architecture with modular separation of concerns for scene graph updates, camera controls, object transforms, and animation export workflows.</li>
+                        <li>Mapped UI state management, real-time preview behavior, and code generation flow for a developer-facing tool — focusing on scalable interaction logic.</li>
+                        <li>Architected reusable component structure, maintainable state handling, and clean data flow between editor controls and 3D scene state.</li>
+                        <li>Explored production concerns including performance optimization, component reusability, and clean generated code output.</li>
+                    </ul>
+                    <p>
+                        <a href="https://lnkd.in/grNSZsvA" class="project-link" target="_blank">Live Demo</a>
+                        |
+                        <a href="https://lnkd.in/gRrNNtGi" class="project-link" target="_blank">Source Code</a>
+                    </p>
+                </div>
+
+                <div class="project-item">
+                    <h3>ClipHub — System Security & Production Architecture</h3>
+                    <p>
+                        <strong>Technologies:</strong> Node.js, React.js, MongoDB, Security Architecture, REST APIs
+                    </p>
+                    <ul>
+                        <li>Analyzed file upload system architecture for security risks including unsafe file types, XSS attacks, DOS exposure, and public storage vulnerabilities.</li>
+                        <li>Proposed and implemented layered security architecture: MIME whitelisting, file size limits, private storage with UUID naming, and file signature validation.</li>
+                        <li>Designed rate limiting middleware, validation layers, and error handling for reliable production system behavior.</li>
+                        <li>Raised architectural concerns and submitted improvements via open-source issue and PR workflows.</li>
+                    </ul>
+                </div>
+
+                <div class="project-item">
+                    <h3>DOPO — Full-Stack System Architecture</h3>
+                    <p>
+                        <strong>Technologies:</strong> Next.js, Supabase, Authentication, Database Design, REST APIs
+                    </p>
+                    <ul>
+                        <li>Architected a full-stack collaboration platform with clear separation between frontend presentation, API layer, and database-backed services.</li>
+                        <li>Designed database schema, authentication flow, and API endpoint structure for user management, project CRUD, and collaboration features.</li>
+                    </ul>
+                    <p>
+                        <a href="https://dopo.vercel.app/" class="project-link" target="_blank">Live Demo</a>
+                    </p>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div>
+
+            <section class="section skills">
+                <h2>Skills</h2>
+                <ul>
+                    <li>JavaScript (ES6+)</li>
+                    <li>React.js</li>
+                    <li>Next.js</li>
+                    <li>Node.js</li>
+                    <li>Express.js</li>
+                    <li>REST API Design</li>
+                    <li>MongoDB</li>
+                    <li>Supabase</li>
+                    <li>System Design Basics</li>
+                    <li>State Architecture</li>
+                    <li>API Design</li>
+                    <li>Database Design & Schema</li>
+                    <li>Security Architecture</li>
+                    <li>Git & GitHub</li>
+                </ul>
+            </section>
+
+            <section class="section certifications">
+                <h2>Certifications</h2>
+                <ul>
+                    <li><strong>HackerRank Problem Solving (Basic)</strong> — Cert ID: 9BCB3066DEA3</li>
+                    <li><strong>Complete Java Programming Course</strong> — GeeksforGeeks, April 2024</li>
+                    <li><strong>Web Development Hackathon</strong> — Tutedude, July 2025</li>
+                    <li><strong>HackWithUttarPradesh 2025</strong> — Agentic AI Hackathon (5-member team)</li>
+                    <li><strong>Appian AI Application Challenge</strong> — Shaastra 2026, IIT Madras</li>
+                    <li><strong>Prompt Engineering for ChatGPT & LLMs</strong> — DeepLearning.AI, June 2024</li>
+                    <li><strong>AI For Everyone</strong> — DeepLearning.AI, May 2024</li>
+                    <li><strong>UI and UX Design Fundamentals</strong> — Design Institute, July 2024</li>
+                </ul>
+            </section>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
