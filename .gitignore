@@ -1,14 +1,42 @@
-# Private context file — contains personal data, do not share
+# ⚠️ Private Context File — contains personal data, do NOT share
 pranjal-context.md
 
-# OS files
+# OS junk files
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
 Thumbs.db
+ehthumbs.db
+Desktop.ini
 *.swp
 *.swo
+*~
 
-# Editor files
+# Editor / IDE
 .vscode/
 .idea/
 *.sublime-project
 *.sublime-workspace
+*.sublime-notebook
+*.iml
+*.code-workspace
+
+# Node / npm (if any)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+
+# Generated PDFs (user-created from Print button)
+*.pdf
